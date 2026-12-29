@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">Product Details | Rajat Group Of Industries — Raipur, C.G.</title>
+  <meta id="pageDesc" name="description" content="Industrial steel, SS pipes, fittings, valves, flanges, sheets, rounds, fasteners &amp; non-ferrous supplies in Raipur, Chhattisgarh." />
+  <link rel="icon" type="image/jpeg" href="assets/rgi_logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>Station Road, Moudhapara, Raipur, C.G. 492001</span>
+        <span class="sep">•</span>
+        <span>Open 10:00 AM – 10:00 PM • ★ 5.0 Customer Rated</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download>Download 2026 Catalogue (PDF)</a>
+        <a href="tel:+919755999878">+91-9755999878</a>
+        <a href="mailto:sales@rajatgroups.com">sales@rajatgroups.com</a>
+        <a href="mailto:info@rajatgroups.com">info@rajatgroups.com</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/rgi_logo.jpg" alt="Rajat Group Of Industries Logo" style="height:46px; width:46px; object-fit:contain; border-radius:8px; background:#fff; padding:2px;" />
+        </div>
+        <div>
+          <div class="brand-name">RAJAT GROUP OF INDUSTRIES</div>
+          <div class="brand-sub">Steel • Pipes &amp; Fittings • Industrial Supplies</div>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" style="color:var(--cyan-dark);">Products</a></li>
+        <li><a href="index.html#engineering">Calculator</a></li>
+        <li><a href="index.html#blogs">Blogs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download class="btn btn-outline-navy btn-sm">Catalogue PDF</a>
+        <a href="#productRfq" class="btn btn-gold btn-sm">Request Quote</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <a href="products.html">Products</a> / <span id="crumbName">Product Details</span>
+      </div>
+      <h1 id="detailHeading">Loading Product...</h1>
+      <p id="detailSub"></p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="detail-grid">
+        <div class="detail-photo-wrap">
+          <img id="detailImg" src="assets/prod_pipes.jpg" alt="" />
+        </div>
+        <div>
+          <div class="section-kicker" id="detailCode">PRODUCT</div>
+          <h2 class="section-title" id="detailTitle" style="margin-bottom:12px;"></h2>
+          <p id="detailSummary" style="color:var(--slate-600); font-size:1rem; margin-bottom:18px;"></p>
+          <div class="product-chips" id="detailChips" style="margin-bottom:22px;"></div>
+
+          <div class="detail-highlights">
+            <div class="pillar-item">
+              <strong>Ready Stock in Raipur, C.G.</strong>
+              <span>Available for immediate pickup or doorstep delivery across Urla, Siltara, Bhilai, Durg, Korba &amp; Bilaspur.</span>
+            </div>
+            <div class="pillar-item">
+              <strong>Certified Material &amp; Competitive Pricing</strong>
+              <span>Supplied with IS / ASTM / ASME / DIN compliance at wholesale rates from Rajat Group Of Industries.</span>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:22px;">
+            <a href="#productRfq" class="btn btn-primary">Request Instant Quote</a>
+            <a id="detailWaBtn" href="https://wa.me/919755999878" target="_blank" rel="noopener" class="btn btn-gold">WhatsApp Inquiry</a>
+            <a href="products.html" class="btn btn-outline-navy">← All Products</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:46px;">
+        <h3 style="color:var(--navy); font-size:1.3rem; margin-bottom:14px;">Technical Specifications, Sizes &amp; Material Grades</h3>
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Item / Type</th>
+                <th>Material Grade</th>
+                <th>Size Range</th>
+                <th>Schedule / Class</th>
+                <th>Standard</th>
+              </tr>
+            </thead>
+            <tbody id="detailSpecBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT-SPECIFIC RFQ -->
+  <section class="section section-alt" id="productRfq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Direct Product Enquiry</div>
+        <h2 class="section-title" id="rfqHeading">Request Quote</h2>
+        <p class="section-desc">Share your required sizes, grades, and quantities. Our Station Road, Raipur team responds quickly with best rates.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="rfq-form" id="rfqForm" name="product-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-product-page-bound="true">
+          <input type="hidden" name="form-name" value="product-quote" />
+          <p style="display:none;"><label>Leave empty: <input name="bot-field" /></label></p>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rfqName">Your Name *</label>
+              <input type="text" id="rfqName" name="name" placeholder="e.g. Rajesh Sharma" required />
+            </div>
+            <div class="form-group">
+              <label for="rfqPhone">Phone / WhatsApp *</label>
+              <input type="tel" id="rfqPhone" name="phone" placeholder="+91 98XXXXXXXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rfqCategory">Selected Product</label>
+            <input type="text" id="rfqCategory" name="product" readonly />
+          </div>
+          <div class="form-group">
+            <label for="rfqDetails">Sizes, Grades &amp; Quantities *</label>
+            <textarea id="rfqDetails" name="details" rows="4" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit Quote Request</button>
+          </div>
+          <div class="form-toast" id="formToast" role="status"></div>
+        </form>
+        <aside class="contact-card">
+          <h3>Raipur Head Office</h3>
+          <p class="contact-sub">Shop No 32, Smt. Suraj Devi Shukla Market, Near Hotel Chandra, Station Road, Moudhapara, Raipur, C.G. 492001</p>
+          <div class="contact-item">
+            <span class="contact-lbl">Direct Phone &amp; Landline</span>
+            <p><a href="tel:+919755999878">+91-9755999878</a> • <a href="tel:+919755999313">+91-9755999313</a><br /><a href="tel:07714084318">0771-4084318 (Landline)</a></p>
+          </div>
+          <div class="contact-item">
+            <span class="contact-lbl">Email &amp; Hours</span>
+            <p><a href="mailto:sales@rajatgroups.com">sales@rajatgroups.com</a> • <a href="mailto:info@rajatgroups.com">info@rajatgroups.com</a><br /><a href="mailto:rajatgroupofind@gmail.com">rajatgroupofind@gmail.com</a><br />Open 10:00 AM – 10:00 PM (Mon–Sun)</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED PRODUCTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Explore More</div>
+        <h2 class="section-title">Related Industrial Products</h2>
+      </div>
+      <div class="products-grid" id="relatedGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+919755999878">Call +91-9755999878</a>
+    <a id="stickyWaBtn" href="https://wa.me/919755999878" target="_blank" rel="noopener" class="wa-bar">WhatsApp Quote</a>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id');
+      const products = window.RAJAT_PRODUCTS || [];
+      const p = products.find((item) => item.id === id) || products[0];
+      if (!p) return;
+
+      document.title = `${p.name} in Raipur, C.G. | Rajat Group Of Industries`;
+      const desc = document.getElementById('pageDesc');
+      if (desc) desc.setAttribute('content', `${p.name} supplier in Raipur, Chhattisgarh. ${p.summary}`);
+
+      document.getElementById('crumbName').textContent = p.name;
+      document.getElementById('detailHeading').textContent = `${p.name} — Raipur, C.G.`;
+      document.getElementById('detailSub').textContent = `${p.sizeChip} • ${p.standardChip}`;
+      document.getElementById('detailCode').textContent = p.section;
+      document.getElementById('detailTitle').textContent = p.name;
+      document.getElementById('detailSummary').textContent = p.summary;
+
+      const img = document.getElementById('detailImg');
+      img.src = p.image;
+      img.alt = `${p.name} - Rajat Group Of Industries Raipur`;
+
+      document.getElementById('detailChips').innerHTML =
+        `<span class="chip">${p.sizeChip}</span><span class="chip">${p.standardChip}</span>` +
+        p.grades.map((g) => `<span class="chip">${g}</span>`).join('');
+
+      document.getElementById('detailSpecBody').innerHTML = p.specs.map((r) => `
+        <tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>
+      `).join('');
+
+      const waText = encodeURIComponent(`Hello Rajat Group Of Industries (Raipur), I would like a quote for ${p.name}.`);
+      document.getElementById('detailWaBtn').href = `https://wa.me/919755999878?text=${waText}`;
+      document.getElementById('stickyWaBtn').href = `https://wa.me/919755999878?text=${waText}`;
+
+      document.getElementById('rfqHeading').textContent = `Request Quote for ${p.name}`;
+      document.getElementById('rfqCategory').value = p.name;
+      document.getElementById('rfqDetails').value = `Interested in ${p.name} (${p.sizeChip}). Please share availability and pricing for Raipur/Chhattisgarh delivery.`;
+
+      const related = products.filter((item) => item.id !== p.id && item.category === p.category).slice(0, 3);
+      const fallback = related.length >= 3 ? related : products.filter((item) => item.id !== p.id).slice(0, 3);
+      document.getElementById('relatedGrid').innerHTML = fallback.map((rel) => `
+        <article class="product-card">
+          <div class="product-visual">
+            <img class="product-visual-bg" src="${rel.image}" alt="${rel.name}" loading="lazy" />
+            <span class="product-sec-badge">${rel.section}</span>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">${rel.name}</h3>
+            <p class="product-summary">${rel.summary}</p>
+            <div class="product-chips"><span class="chip">${rel.sizeChip}</span><span class="chip">${rel.standardChip}</span></div>
+            <div class="product-actions">
+              <a href="product.html?id=${rel.id}" class="btn btn-primary btn-sm">View Product Page →</a>
+              <a href="product.html?id=${rel.id}#productRfq" class="btn btn-outline-navy btn-sm">Enquire</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      const rfqForm = document.getElementById('rfqForm');
+      const formToast = document.getElementById('formToast');
+      if (rfqForm && formToast) {
+        rfqForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const name = document.getElementById('rfqName').value.trim();
+          try {
+            await fetch('/', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+              body: new URLSearchParams(new FormData(rfqForm)).toString()
+            });
+          } catch (_) {}
+          formToast.textContent = `Thank you, ${name}! Your quote request for "${p.name}" has been submitted. Our Raipur team will contact you shortly on +91-9755999878.`;
+        });
+      }
+
+      const mobileToggle = document.getElementById('mobileToggle');
+      const navMenu = document.getElementById('navMenu');
+      if (mobileToggle && navMenu) {
+        mobileToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+      }
+    });
+  </script>
+</body>
+</html>

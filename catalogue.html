@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rajat Group Of Industries — 2026 Product Catalogue &amp; Engineering Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #0f172a;
+      background: #cbd5e1;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 12px auto;
+      background: #ffffff;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.18);
+      page-break-after: always;
+      break-after: page;
+    }
+    .page:last-child { page-break-after: auto; break-after: auto; }
+
+    /* COVER PAGE */
+    .cover-page {
+      background: linear-gradient(155deg, #061325 0%, #0b1f3a 52%, #133159 100%);
+      color: #ffffff;
+      padding: 16mm 15mm 12mm;
+      justify-content: space-between;
+    }
+    .cover-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.18;
+      z-index: 0;
+    }
+    .cover-content { position: relative; z-index: 2; display: flex; flex-direction: column; height: 100%; justify-content: space-between; }
+    .cover-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .logo-pill {
+      background: #ffffff;
+      color: #0b1f3a;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+    .logo-pill-title { font-weight: 800; font-size: 13px; letter-spacing: 0.3px; }
+    .logo-pill-sub { font-size: 8.5px; font-weight: 700; color: #0284c7; letter-spacing: 0.5px; }
+    .std-pills { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+    .std-pill {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #e2e8f0;
+      font-size: 8.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .std-pill.gold { border-color: #f59e0b; color: #fbbf24; }
+
+    .cover-hero { margin: 18mm 0 8mm; }
+    .cover-kicker {
+      display: inline-block;
+      background: #d97706;
+      color: #ffffff;
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      padding: 5px 12px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .cover-title { font-size: 31px; line-height: 1.12; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 12px; }
+    .cover-title span { color: #38bdf8; }
+    .cover-lead { font-size: 11.5px; color: #cbd5e1; max-width: 155mm; line-height: 1.55; }
+
+    .cover-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 10mm 0;
+    }
+    .cover-card {
+      background: #ffffff;
+      color: #0b1f3a;
+      border-radius: 8px;
+      overflow: hidden;
+      border-bottom: 3px solid #0ea5e9;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.28);
+    }
+    .cover-card img { width: 100%; height: 36mm; object-fit: cover; display: block; }
+    .cover-card-body { padding: 8px 10px; text-align: center; }
+    .cover-card-body strong { display: block; font-size: 9.5px; color: #0b1f3a; margin-bottom: 2px; }
+    .cover-card-body span { font-size: 8px; color: #475569; }
+
+    .cover-bottom-box {
+      background: rgba(11, 31, 58, 0.88);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-left: 4px solid #f59e0b;
+      border-radius: 8px;
+      padding: 12px 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      font-size: 8.5px;
+    }
+    .cover-bottom-box strong { display: block; color: #38bdf8; font-size: 8px; letter-spacing: 0.7px; margin-bottom: 3px; }
+    .cover-footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5px;
+      color: #94a3b8;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+
+    /* INNER PAGES */
+    .inner-top {
+      background: #0b1f3a;
+      color: #ffffff;
+      padding: 8px 15mm;
+      border-bottom: 3px solid #d97706;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9px;
+    }
+    .inner-top-left { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+    .inner-top-left span { color: #38bdf8; font-weight: 700; }
+    .inner-top-right { color: #cbd5e1; font-size: 8.5px; }
+
+    .inner-body { padding: 10mm 15mm 8mm; flex: 1; display: flex; flex-direction: column; }
+    .inner-footer {
+      padding: 7px 15mm;
+      border-top: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8px;
+      color: #64748b;
+      background: #f8fafc;
+    }
+
+    .bar-heading {
+      background: #0b1f3a;
+      color: #ffffff;
+      padding: 7px 12px;
+      border-radius: 5px;
+      border-left: 4px solid #d97706;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .bar-heading h2 { font-size: 11.5px; font-weight: 800; letter-spacing: 0.3px; }
+    .bar-heading span {
+      background: rgba(255,255,255,0.12);
+      font-size: 7.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      color: #e2e8f0;
+    }
+
+    /* PAGE 2 */
+    .about-split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; margin-bottom: 14px; }
+    .about-p { font-size: 9.2px; color: #334155; line-height: 1.55; margin-bottom: 8px; }
+    .vm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+    .vm-box { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3px solid #0284c7; border-radius: 6px; padding: 8px 10px; }
+    .vm-box strong { display: block; font-size: 9px; color: #0b1f3a; margin-bottom: 2px; }
+    .vm-box span { font-size: 8px; color: #475569; line-height: 1.4; display: block; }
+    .about-photo-box { border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+    .about-photo-box img { width: 100%; height: 48mm; object-fit: cover; display: block; }
+    .about-photo-cap { background: #0b1f3a; color: #cbd5e1; font-size: 7.5px; padding: 5px 8px; display: flex; justify-content: space-between; }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 14px; }
+    .adv-box { background: #f8fafc; border: 1px solid #e2e8f0; border-top: 2.5px solid #0284c7; border-radius: 6px; padding: 8px 9px; }
+    .adv-box strong { display: block; font-size: 8.5px; color: #0b1f3a; margin-bottom: 3px; }
+    .adv-box span { font-size: 7.6px; color: #475569; line-height: 1.4; display: block; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .ind-box { background: #ffffff; border: 1px solid #e2e8f0; border-left: 3px solid #d97706; border-radius: 6px; padding: 8px 10px; }
+    .ind-box strong { display: block; font-size: 8.8px; color: #0b1f3a; margin-bottom: 3px; }
+    .ind-box span { font-size: 7.6px; color: #475569; line-height: 1.4; display: block; }
+
+    /* PORTFOLIO OVERVIEW PAGE 3 */
+    .overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .ov-card { border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden; background: #fff; }
+    .ov-card img { width: 100%; height: 27mm; object-fit: cover; display: block; }
+    .ov-body { padding: 7px 9px; }
+    .ov-tag { font-size: 7px; font-weight: 800; color: #0284c7; letter-spacing: 0.6px; }
+    .ov-body h4 { font-size: 8.8px; color: #0b1f3a; margin: 2px 0 3px; }
+    .ov-body p { font-size: 7.3px; color: #475569; line-height: 1.35; }
+
+    /* SPEC BLOCKS */
+    .spec-block { margin-bottom: 11px; }
+    .spec-top { display: grid; grid-template-columns: 44mm 1fr; gap: 12px; align-items: center; margin-bottom: 7px; }
+    .spec-top img { width: 44mm; height: 27mm; object-fit: cover; border-radius: 6px; border: 1px solid #cbd5e1; }
+    .spec-top p { font-size: 8.5px; color: #334155; line-height: 1.48; }
+    .spec-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 5px; }
+    .spec-chip { font-size: 7.2px; font-weight: 700; background: #f1f5f9; border: 1px solid #cbd5e1; color: #0b1f3a; padding: 2px 7px; border-radius: 4px; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 7.6px; }
+    th { background: #0b1f3a; color: #ffffff; text-align: left; padding: 5px 8px; font-weight: 700; font-size: 7.3px; }
+    td { padding: 4.5px 8px; border-bottom: 1px solid #e2e8f0; color: #334155; }
+    tr:nth-child(even) td { background: #f8fafc; }
+
+    /* FINAL PAGE */
+    .qa-step { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 3.5px solid #0284c7; border-radius: 6px; padding: 8px 11px; margin-bottom: 7px; }
+    .qa-step strong { display: block; font-size: 8.8px; color: #0b1f3a; margin-bottom: 2px; }
+    .qa-step span { font-size: 7.8px; color: #475569; }
+    .contact-banner {
+      margin-top: auto;
+      background: linear-gradient(135deg, #061325 0%, #0b1f3a 100%);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 14px 18px;
+      border-top: 3px solid #d97706;
+    }
+    .contact-banner h3 { font-size: 13px; margin-bottom: 8px; }
+    .contact-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; font-size: 8.2px; color: #cbd5e1; }
+    .contact-cols strong { display: block; color: #38bdf8; font-size: 7.2px; text-transform: uppercase; letter-spacing: 0.7px; }
+
+    @media print {
+      body { background: #ffffff; }
+      .page { margin: 0; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER -->
+  <section class="page cover-page">
+    <img class="cover-bg-img" src="assets/infra_plant.jpg" alt="" />
+    <div class="cover-content">
+      <div class="cover-header">
+        <div class="logo-pill">
+          <img src="assets/rgi_logo.jpg" alt="Rajat Group Of Industries Logo" style="height:38px; width:38px; object-fit:contain; border-radius:6px;" />
+          <div>
+            <div class="logo-pill-title">RAJAT GROUP OF INDUSTRIES</div>
+            <div class="logo-pill-sub">STOCKISTS, MFG. &amp; SUPPLIERS • RAIPUR, INDIA</div>
+          </div>
+        </div>
+        <div class="std-pills">
+          <span class="std-pill">IS 1239 • IS 2062 • ASTM A312 / A106</span>
+          <span class="std-pill">ASME B16.9 / B16.5 • DIN 931 / 3015</span>
+          <span class="std-pill gold">★ FERROUS &amp; NON-FERROUS SPECIALIST</span>
+        </div>
+      </div>
+
+      <div class="cover-hero">
+        <div class="cover-kicker">PRODUCT CATALOGUE &amp; ENGINEERING GUIDE • 2026–2027 EDITION</div>
+        <h1 class="cover-title">INDUSTRIAL <span>STEEL, PIPES, FITTINGS</span> &amp; HARDWARE</h1>
+        <p class="cover-lead">
+          Complete range of Industrial Raw Material Pipes, Pipe Fittings, Flanges, Ball Valves, Sheets, Plates, Perforated Sheets, Flats, S.S. Rounds, Nut-Bolt, Washers, Springs, Anchors, Clamps, Wire Mesh, Gun-Metal &amp; S.S. Furniture Items.
+        </p>
+
+        <div class="cover-cards">
+          <div class="cover-card">
+            <img src="assets/prod_pipes.jpg" alt="Pipes & Fittings" />
+            <div class="cover-card-body">
+              <strong>PIPES &amp; PIPE FITTINGS</strong>
+              <span>SS, MS, GI &amp; HDPE-Lined • Elbows, Tees</span>
+            </div>
+          </div>
+          <div class="cover-card">
+            <img src="assets/prod_valves.jpg" alt="Flanges & Ball Valves" />
+            <div class="cover-card-body">
+              <strong>FLANGES &amp; BALL VALVES</strong>
+              <span>SORF, WNRF, Ball, Gate &amp; NRV Valves</span>
+            </div>
+          </div>
+          <div class="cover-card">
+            <img src="assets/prod_round_bars.jpg" alt="Round Bars & S.S. Rounds" />
+            <div class="cover-card-body">
+              <strong>S.S. ROUNDS &amp; FASTENERS</strong>
+              <span>Round Bars, Nut-Bolt, Washers, Springs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="cover-bottom-box">
+          <div>
+            <strong>MATERIALS</strong>
+            SS 304, 304L, 316, 316L, Mild Steel, Carbon Steel, High-Tensile, Gun-Metal, Copper, Brass &amp; Al
+          </div>
+          <div>
+            <strong>13 PRODUCT VERTICALS</strong>
+            Pipes, Fittings, Flanges, Valves, Sheets, Perforated Sheets, Rounds, Fasteners, Springs, Mesh &amp; Furniture
+          </div>
+          <div>
+            <strong>END-TO-END SERVICES</strong>
+            Technical Consultation, On-Site Installation, Doorstep Delivery &amp; Custom AMC
+          </div>
+        </div>
+        <div class="cover-footer">
+          <span>Rajat Group Of Industries | Station Road, Raipur, Chhattisgarh 492001</span>
+          <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com • www.rajatgroups.com</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: COMPANY PROFILE -->
+  <section class="page">
+    <div class="inner-top">
+      <div class="inner-top-left">RAJAT GROUP OF INDUSTRIES <span>COMPANY PROFILE &amp; CAPABILITIES</span></div>
+      <div class="inner-top-right">Station Road, Raipur, Chhattisgarh • Ferrous &amp; Non-Ferrous Supplies</div>
+    </div>
+    <div class="inner-body">
+      <div class="bar-heading">
+        <h2>ABOUT RAJAT GROUP OF INDUSTRIES</h2>
+        <span>RAIPUR, CHHATTISGARH</span>
+      </div>
+      <div class="about-split">
+        <div>
+          <p class="about-p">
+            Situated at <strong>Station Road, Raipur-Chhattisgarh</strong>, <strong>Rajat Group Of Industries</strong> is one of Central India's trusted stockists, manufacturers, and suppliers of industrial raw materials, steel products, pipes, pipe fittings, valves, fasteners, wire mesh, and non-ferrous metals.
+          </p>
+          <p class="about-p">
+            We strengthen our clients' operations through proactive product development, timely doorstep delivery, and superior material attributes—reinforcing innovation, cost leadership, and certified quality across every industrial sector.
+          </p>
+          <div class="vm-grid">
+            <div class="vm-box">
+              <strong>Our Vision</strong>
+              <span>To be Central India's most reliable single-window partner for ferrous and non-ferrous industrial supplies.</span>
+            </div>
+            <div class="vm-box">
+              <strong>Our Mission</strong>
+              <span>Deliver certified, zero-defect steel, piping, and hardware at competitive wholesale pricing.</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-photo-box">
+          <img src="assets/about_quality.jpg" alt="Quality Inspection" />
+          <div class="about-photo-cap">
+            <span>IS / ASTM / ASME / DIN Compliant</span>
+            <span>Ready Stock • Raipur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bar-heading">
+        <h2>WHY CHOOSE RAJAT GROUP OF INDUSTRIES?</h2>
+        <span>8 SUPPLY ADVANTAGES</span>
+      </div>
+      <div class="grid-4">
+        <div class="adv-box"><strong>1. Raipur Central Hub</strong><span>Located at Station Road for rapid dispatch across Chhattisgarh &amp; India.</span></div>
+        <div class="adv-box"><strong>2. 13+ Product Verticals</strong><span>Pipes, fittings, flanges, valves, sheets, rounds, fasteners, mesh &amp; gun-metal.</span></div>
+        <div class="adv-box"><strong>3. Ferrous &amp; Non-Ferrous</strong><span>Complete stock in SS, MS, CS, GI, Copper, Brass, Gun-Metal &amp; Aluminium.</span></div>
+        <div class="adv-box"><strong>4. Exceptional Staff</strong><span>Experienced engineers &amp; procurement specialists for fast quotes.</span></div>
+        <div class="adv-box"><strong>5. Premium Quality</strong><span>Strict dimensional &amp; grade checks conforming to IS, ASTM, ASME &amp; DIN.</span></div>
+        <div class="adv-box"><strong>6. Affordable Pricing</strong><span>Direct wholesale sourcing ensuring competitive rates for bulk orders.</span></div>
+        <div class="adv-box"><strong>7. Doorstep Delivery</strong><span>Reliable supply-chain logistics for timely on-site material delivery.</span></div>
+        <div class="adv-box"><strong>8. Consultation &amp; AMC</strong><span>On-site installation support and customized Annual Maintenance Contracts.</span></div>
+      </div>
+
+      <div class="bar-heading">
+        <h2>INDUSTRIES WE SERVE</h2>
+        <span>CORE INDUSTRIAL APPLICATIONS</span>
+      </div>
+      <div class="grid-3">
+        <div class="ind-box"><strong>Steel, Power &amp; Mining Plants</strong><span>Heavy-duty seamless pipes, plates, high-tensile fasteners &amp; valves.</span></div>
+        <div class="ind-box"><strong>Construction &amp; Infrastructure</strong><span>Structural steel, GI &amp; HDPE-lined RCC pipes, anchors &amp; scaffolding hardware.</span></div>
+        <div class="ind-box"><strong>Chemical, Pharma &amp; Food</strong><span>Corrosion-resistant SS 304/316 pipes, fittings, perforated sheets &amp; wire mesh.</span></div>
+        <div class="ind-box"><strong>Water Supply &amp; Municipal</strong><span>HDPE-lined RCC pipes, GI piping, industrial flanges &amp; heavy pipe clamps.</span></div>
+        <div class="ind-box"><strong>Heavy Engineering &amp; OEMs</strong><span>S.S. rounds, bright bars, gun-metal bushes, springs &amp; precision fasteners.</span></div>
+        <div class="ind-box"><strong>Commercial &amp; Plant Maintenance</strong><span>S.S. furniture items, rapid shutdown spares &amp; scheduled AMC support.</span></div>
+      </div>
+    </div>
+    <div class="inner-footer">
+      <span>RAJAT GROUP OF INDUSTRIES | Station Road, Raipur, Chhattisgarh</span>
+      <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com</span>
+      <span>Page 2</span>
+    </div>
+  </section>
+
+  <!-- PAGE 3: PORTFOLIO OVERVIEW (ALL 13) -->
+  <section class="page">
+    <div class="inner-top">
+      <div class="inner-top-left">RAJAT GROUP OF INDUSTRIES <span>PRODUCT PORTFOLIO OVERVIEW</span></div>
+      <div class="inner-top-right">13 Dedicated Product Verticals</div>
+    </div>
+    <div class="inner-body">
+      <div class="bar-heading">
+        <h2>COMPLETE PRODUCT RANGE — AT A GLANCE</h2>
+        <span>STOCKISTS &amp; SUPPLIERS</span>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+      <div id="overviewLastCard" style="margin-top:8px;"></div>
+    </div>
+    <div class="inner-footer">
+      <span>RAJAT GROUP OF INDUSTRIES | Station Road, Raipur, Chhattisgarh</span>
+      <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com</span>
+      <span>Page 3</span>
+    </div>
+  </section>
+
+  <!-- DYNAMIC PRODUCT SPEC PAGES (PAGES 4-7: Products 1-12) -->
+  <div id="specPagesContainer"></div>
+
+  <!-- PAGE 8: PRODUCT 13 + PIPE CHART -->
+  <section class="page">
+    <div class="inner-top">
+      <div class="inner-top-left">RAJAT GROUP OF INDUSTRIES <span>PRODUCT 13 &amp; TECHNICAL PIPE CHART</span></div>
+      <div class="inner-top-right">ASME B36.19M / B36.10</div>
+    </div>
+    <div class="inner-body">
+      <div id="product13Slot"></div>
+      <div class="bar-heading" style="margin-top:6px;">
+        <h2>PIPE DIMENSIONS &amp; WEIGHT PER METER REFERENCE</h2>
+        <span>WT (MM) &amp; WEIGHT (KG/M)</span>
+      </div>
+      <table style="margin-bottom:10px;">
+        <thead>
+          <tr>
+            <th>DN (mm)</th>
+            <th>NPS (Inch)</th>
+            <th>OD (mm)</th>
+            <th>Schedule 10 / 10S</th>
+            <th>Schedule 40 / STD</th>
+            <th>Schedule 80 / XS</th>
+            <th>Schedule 160</th>
+          </tr>
+        </thead>
+        <tbody id="pdfPipeBody"></tbody>
+      </table>
+      <div class="vm-grid" style="margin-top:0;">
+        <div class="vm-box">
+          <strong>Theoretical Weight Formula</strong>
+          <span>Weight (kg/m) = (OD − WT) × WT × 0.02466 (Carbon Steel) or × 0.02491 (Austenitic SS 304/316).</span>
+        </div>
+        <div class="vm-box">
+          <strong>Custom Cut Lengths &amp; End Finishes</strong>
+          <span>Available in random (5–7m) and custom cut lengths with plain, beveled, or threaded ends.</span>
+        </div>
+      </div>
+    </div>
+    <div class="inner-footer">
+      <span>RAJAT GROUP OF INDUSTRIES | Station Road, Raipur, Chhattisgarh</span>
+      <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com</span>
+      <span>Page 8</span>
+    </div>
+  </section>
+
+  <!-- PAGE 9: QA, SERVICES, GALLERY & CONTACT -->
+  <section class="page">
+    <div class="inner-top">
+      <div class="inner-top-left">RAJAT GROUP OF INDUSTRIES <span>QUALITY, SERVICES &amp; CONTACT</span></div>
+      <div class="inner-top-right">Station Road, Raipur, Chhattisgarh 492001</div>
+    </div>
+    <div class="inner-body">
+      <div class="bar-heading">
+        <h2>SERVICE EXCELLENCE &amp; QUALITY ASSURANCE PROTOCOL</h2>
+        <span>CONSULTATION TO AMC</span>
+      </div>
+      <div class="qa-step"><strong>1. Technical Consultation &amp; Grade Selection</strong><span>Expert guidance on matching IS, ASTM, ASME, and DIN grades to project pressure, temperature, and corrosion requirements.</span></div>
+      <div class="qa-step"><strong>2. Certified Stock &amp; Dimensional Verification</strong><span>Every batch of pipes, fittings, flanges, valves, steel plates, and fasteners is verified for dimensions and standard compliance.</span></div>
+      <div class="qa-step"><strong>3. On-Site Installation Support</strong><span>Reliable, hassle-free installation services executed by experienced personnel at minimal charges.</span></div>
+      <div class="qa-step"><strong>4. Doorstep Logistics &amp; Custom AMC</strong><span>Timely doorstep delivery across Raipur, Chhattisgarh, and pan-India, backed by customized Annual Maintenance Contracts.</span></div>
+
+      <div class="bar-heading" style="margin-top:8px;">
+        <h2>READY STOCK GALLERY — RAIPUR WAREHOUSE</h2>
+        <span>FERROUS &amp; NON-FERROUS</span>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(6, 1fr); gap:8px; margin-bottom:12px;">
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_pipes.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Pipes" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">Pipes</div>
+        </div>
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_flanges.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Flanges" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">Flanges</div>
+        </div>
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_valves.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Valves" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">Valves</div>
+        </div>
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_round_bars.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Round Bars" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">S.S. Rounds</div>
+        </div>
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_fasteners.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Fasteners" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">Fasteners</div>
+        </div>
+        <div style="border:1px solid #cbd5e1; border-radius:5px; overflow:hidden; text-align:center;">
+          <img src="assets/prod_gunmetal.jpg" style="width:100%; height:22mm; object-fit:cover;" alt="Gun-Metal" />
+          <div style="font-size:7px; font-weight:700; padding:3px; color:#0b1f3a;">Gun-Metal</div>
+        </div>
+      </div>
+
+      <div class="contact-banner">
+        <h3>INQUIRIES, QUOTATIONS &amp; VENDOR REGISTRATION — RAJAT GROUP OF INDUSTRIES</h3>
+        <div class="contact-cols">
+          <div>
+            <strong>HEAD OFFICE ADDRESS</strong>
+            Shop No 32, Shurja Devi Shukla Market, Near Hotel Chandra, Station Road, Raipur-Chhattisgarh, 492001, India
+          </div>
+          <div>
+            <strong>DIRECT PHONE &amp; EMAIL</strong>
+            +91-9755999878 • +91-9755999313<br />sales@rajatgroups.com • info@rajatgroups.com • www.rajatgroups.com
+          </div>
+          <div>
+            <strong>CORE STOCK</strong>
+            Pipes, Fittings, Flanges, Valves, Sheets, Plates, Perforated Sheets, Flats, S.S. Rounds, Fasteners, Springs, Clamps, Wire Mesh, Gun-Metal &amp; S.S. Furniture
+          </div>
+          <div>
+            <strong>SUPPLY COVERAGE</strong>
+            Raipur • Urla • Siltara • Bhilai • Durg • Korba • Bilaspur • Raigarh • Pan-India
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="inner-footer">
+      <span>RAJAT GROUP OF INDUSTRIES | Station Road, Raipur, Chhattisgarh</span>
+      <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com</span>
+      <span>Page 9</span>
+    </div>
+  </section>
+
+  <script src="data.js"></script>
+  <script>
+    const products = window.RAJAT_PRODUCTS || [];
+    const ov = document.getElementById('overviewGrid');
+    ov.innerHTML = products.slice(0, 12).map((p) => `
+      <div class="ov-card">
+        <img src="${p.image}" alt="${p.name}" />
+        <div class="ov-body">
+          <div class="ov-tag">${p.section}</div>
+          <h4>${p.name}</h4>
+          <p>${p.sizeChip} • ${p.standardChip}</p>
+        </div>
+      </div>
+    `).join('');
+
+    const lastP = products[12];
+    if (lastP) {
+      document.getElementById('overviewLastCard').innerHTML = `
+        <div class="ov-card" style="display:grid; grid-template-columns:64mm 1fr; align-items:center;">
+          <img src="${lastP.image}" alt="${lastP.name}" style="height:21mm;" />
+          <div class="ov-body" style="padding:8px 12px;">
+            <div class="ov-tag">${lastP.section}</div>
+            <h4>${lastP.name}</h4>
+            <p>${lastP.summary} (${lastP.sizeChip} • ${lastP.standardChip})</p>
+          </div>
+        </div>
+      `;
+    }
+
+    const renderSpecBlock = (p) => `
+      <div class="spec-block">
+        <div class="bar-heading">
+          <h2>${p.section} | ${p.name.toUpperCase()}</h2>
+          <span>${p.standardChip}</span>
+        </div>
+        <div class="spec-top">
+          <img src="${p.image}" alt="${p.name}" />
+          <div>
+            <p>${p.summary}</p>
+            <div class="spec-chips">
+              <span class="spec-chip">${p.sizeChip}</span>
+              ${p.grades.map((g) => `<span class="spec-chip">${g}</span>`).join('')}
+            </div>
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr><th>Item / Type</th><th>Material Grade</th><th>Size Range</th><th>Schedule / Class</th><th>Standard</th></tr>
+          </thead>
+          <tbody>
+            ${p.specs.map((r) => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+    `;
+
+    // Products 1-12 across Pages 4-7 (3 per page)
+    const container = document.getElementById('specPagesContainer');
+    let pageNum = 4;
+    let html = '';
+    for (let i = 0; i < 12; i += 3) {
+      const chunk = products.slice(i, i + 3);
+      html += `
+        <section class="page">
+          <div class="inner-top">
+            <div class="inner-top-left">RAJAT GROUP OF INDUSTRIES <span>TECHNICAL SPECIFICATIONS</span></div>
+            <div class="inner-top-right">Products ${i + 1}–${i + chunk.length}</div>
+          </div>
+          <div class="inner-body">
+            ${chunk.map(renderSpecBlock).join('')}
+          </div>
+          <div class="inner-footer">
+            <span>RAJAT GROUP OF INDUSTRIES | Station Road, Raipur, Chhattisgarh</span>
+            <span>+91-9755999878 • sales@rajatgroups.com • info@rajatgroups.com</span>
+            <span>Page ${pageNum++}</span>
+          </div>
+        </section>
+      `;
+    }
+    container.innerHTML = html;
+
+    if (lastP) {
+      document.getElementById('product13Slot').innerHTML = renderSpecBlock(lastP);
+    }
+
+    const pipeBody = document.getElementById('pdfPipeBody');
+    const chart = window.RAJAT_PIPE_CHART || [];
+    const kg = (od, wt) => ((od - wt) * wt * 0.02466).toFixed(2);
+    pipeBody.innerHTML = chart.map((r) => `
+      <tr>
+        <td><strong>DN ${r.dn}</strong></td>
+        <td>${r.nps}</td>
+        <td>${r.od} mm</td>
+        <td>${r['10S']} mm (${kg(r.od, r['10S'])} kg/m)</td>
+        <td>${r['40S']} mm (${kg(r.od, r['40S'])} kg/m)</td>
+        <td>${r['80S']} mm (${kg(r.od, r['80S'])} kg/m)</td>
+        <td>${r['160']} mm (${kg(r.od, r['160'])} kg/m)</td>
+      </tr>
+    `).join('');
+  </script>
+</body>
+</html>

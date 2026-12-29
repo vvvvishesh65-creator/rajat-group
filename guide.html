@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="gSeoTitle">Product Guide in Raipur, C.G. | Rajat Group Of Industries</title>
+  <meta id="gSeoDesc" name="description" content="Rajat Group Of Industries — Leading supplier in Raipur, Chhattisgarh." />
+  <meta id="gSeoKeywords" name="keywords" content="SS pipe in Raipur, Rajat Group Of Industries Raipur, Chhattisgarh" />
+  <link rel="icon" type="image/jpeg" href="assets/rgi_logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>Station Road, Moudhapara, Raipur, C.G. 492001</span>
+        <span class="sep">•</span>
+        <span>Open 10:00 AM – 10:00 PM • ★ 5.0 Customer Rated</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download>Download 2026 Catalogue (PDF)</a>
+        <a href="tel:+919755999878">+91-9755999878</a>
+        <a href="mailto:sales@rajatgroups.com">sales@rajatgroups.com</a>
+        <a href="mailto:info@rajatgroups.com">info@rajatgroups.com</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/rgi_logo.jpg" alt="Rajat Group Of Industries Logo" style="height:46px; width:46px; object-fit:contain; border-radius:8px; background:#fff; padding:2px;" />
+        </div>
+        <div>
+          <div class="brand-name">RAJAT GROUP OF INDUSTRIES</div>
+          <div class="brand-sub">Steel • Pipes &amp; Fittings • Industrial Supplies</div>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#engineering">Calculator</a></li>
+        <li><a href="index.html#blogs">Blogs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download class="btn btn-outline-navy btn-sm">Catalogue PDF</a>
+        <a href="contact.html" class="btn btn-gold btn-sm">Request Quote</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <a href="products.html">Products</a> / <span id="gCrumb">Raipur Guide</span></div>
+      <h1 id="gTitle">Loading Guide...</h1>
+      <p id="gSubtitle"></p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="detail-grid">
+        <div class="detail-photo-wrap">
+          <img id="gImg" src="assets/prod_pipes.jpg" alt="" />
+        </div>
+        <div>
+          <div class="section-kicker">Raipur, Chhattisgarh Supply Guide</div>
+          <h2 class="section-title" id="gHeading" style="margin-bottom:14px;"></h2>
+          <div id="gBody"></div>
+
+          <div class="guide-highlights" id="gHighlights"></div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:24px;">
+            <a id="gBrowseBtn" href="products.html" class="btn btn-primary">Explore Matching Products →</a>
+            <a id="gWaBtn" href="https://wa.me/919755999878" target="_blank" rel="noopener" class="btn btn-gold">WhatsApp for Today's Rate</a>
+            <a href="tel:+919755999878" class="btn btn-outline-navy">Call +91-9755999878</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">More Raipur Product Guides</div>
+        <h2 class="section-title">Quick Links — Industrial Supply Guides (C.G.)</h2>
+      </div>
+      <div class="guide-pills-grid" id="allGuideLinks"></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+919755999878">Call +91-9755999878</a>
+    <a id="gStickyWa" href="https://wa.me/919755999878" target="_blank" rel="noopener" class="wa-bar">WhatsApp Quote</a>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const guides = window.RAJAT_GUIDES || {};
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('slug') || 'ss-pipe-supplier-in-raipur';
+      const cfg = guides[slug] || Object.values(guides)[0];
+      if (!cfg) return;
+
+      document.title = cfg.seoTitle;
+      document.getElementById('gSeoDesc').setAttribute('content', cfg.seoDesc);
+      document.getElementById('gSeoKeywords').setAttribute('content', cfg.seoKeywords);
+      document.getElementById('gCrumb').textContent = cfg.breadcrumb;
+      document.getElementById('gTitle').textContent = cfg.title;
+      document.getElementById('gSubtitle').textContent = cfg.subtitle;
+      document.getElementById('gHeading').textContent = cfg.title;
+      document.getElementById('gImg').src = cfg.image;
+      document.getElementById('gImg').alt = cfg.title;
+
+      document.getElementById('gBody').innerHTML = cfg.body
+        .map((p) => `<p style="color:var(--slate-600); font-size:0.96rem; margin-bottom:12px; line-height:1.65;">${p}</p>`)
+        .join('');
+
+      document.getElementById('gHighlights').innerHTML = cfg.highlights
+        .map((h) => `<div class="pillar-item"><span>✔ ${h}</span></div>`)
+        .join('');
+
+      document.getElementById('gBrowseBtn').href = `products.html?category=${encodeURIComponent(cfg.relatedCategory)}`;
+      const waMsg = encodeURIComponent(`Hello Rajat Group Of Industries (Raipur), I am looking for ${cfg.breadcrumb}. Please share today's rate and availability.`);
+      document.getElementById('gWaBtn').href = `https://wa.me/919755999878?text=${waMsg}`;
+      document.getElementById('gStickyWa').href = `https://wa.me/919755999878?text=${waMsg}`;
+
+      document.getElementById('allGuideLinks').innerHTML = Object.entries(guides)
+        .map(([k, g]) => `<a href="guide.html?slug=${k}" class="guide-pill ${k === slug ? 'active' : ''}">${g.breadcrumb} →</a>`)
+        .join('');
+    });
+  </script>
+</body>
+</html>

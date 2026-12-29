@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Products | Rajat Group Of Industries — Raipur, C.G.</title>
+  <meta name="description" content="Browse our complete range of industrial steel, SS pipes, Jindal pipes, fittings, flanges, ball valves, sheets, plates, coils, round bars, fasteners, springs, wire mesh, clamps, gun-metal &amp; SS railing in Raipur, Chhattisgarh." />
+  <link rel="icon" type="image/jpeg" href="assets/rgi_logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>Station Road, Moudhapara, Raipur, C.G. 492001</span>
+        <span class="sep">•</span>
+        <span>Open 10:00 AM – 10:00 PM • ★ 5.0 Customer Rated</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download>Download 2026 Catalogue (PDF)</a>
+        <a href="tel:+919755999878">+91-9755999878</a>
+        <a href="mailto:sales@rajatgroups.com">sales@rajatgroups.com</a>
+        <a href="mailto:info@rajatgroups.com">info@rajatgroups.com</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <div class="brand-mark" aria-hidden="true">
+          <img src="assets/rgi_logo.jpg" alt="Rajat Group Of Industries Logo" style="height:46px; width:46px; object-fit:contain; border-radius:8px; background:#fff; padding:2px;" />
+        </div>
+        <div>
+          <div class="brand-name">RAJAT GROUP OF INDUSTRIES</div>
+          <div class="brand-sub">Steel • Pipes &amp; Fittings • Industrial Supplies</div>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html" style="color:var(--cyan-dark);">Products</a></li>
+        <li><a href="index.html#engineering">Calculator</a></li>
+        <li><a href="index.html#blogs">Blogs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download class="btn btn-outline-navy btn-sm">Catalogue PDF</a>
+        <a href="contact.html" class="btn btn-gold btn-sm">Request Quote</a>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-banner">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> / <span>All Products</span></div>
+      <h1>Complete Industrial Product Directory — Raipur, C.G.</h1>
+      <p>Click any product below to open its dedicated specification page with full sizes, grades, standards, and instant quote form.</p>
+    </div>
+  </header>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-tabs" role="tablist">
+          <button type="button" class="filter-btn active" data-category="all">All Products</button>
+          <button type="button" class="filter-btn" data-category="pipes">SS, Jindal, MS &amp; GI Pipes</button>
+          <button type="button" class="filter-btn" data-category="fittings">Buttweld, Forged &amp; Dairy Fittings</button>
+          <button type="button" class="filter-btn" data-category="flanges">Flanges &amp; Gaskets</button>
+          <button type="button" class="filter-btn" data-category="valves">Valves &amp; Ball Valves</button>
+          <button type="button" class="filter-btn" data-category="steel">Sheets, Plates &amp; Coils</button>
+          <button type="button" class="filter-btn" data-category="rounds">Rounds, Patti &amp; Angle/Channel</button>
+          <button type="button" class="filter-btn" data-category="perforated">Perforated, Wiremesh &amp; Weldmesh</button>
+          <button type="button" class="filter-btn" data-category="fasteners">Nut-Bolt, Springs &amp; SS Wire</button>
+          <button type="button" class="filter-btn" data-category="clamps">Industrial Clamps</button>
+          <button type="button" class="filter-btn" data-category="gunmetal">Gun-Metal &amp; Non-Ferrous</button>
+          <button type="button" class="filter-btn" data-category="furniture">SS Railing &amp; Furniture</button>
+        </div>
+
+        <select id="gradeFilter" class="grade-select" aria-label="Filter by material">
+          <option value="all">All Material Grades</option>
+          <option value="SS 304 / 304L / 316 / 316L">Stainless Steel (304 / 316L)</option>
+          <option value="Mild / Carbon Steel">Ferrous (Mild &amp; Carbon Steel)</option>
+          <option value="High-Tensile Alloy">High-Tensile Alloy</option>
+          <option value="GI / HDPE-Lined">GI &amp; HDPE-Lined</option>
+          <option value="Brass / Gun-Metal">Gun-Metal / Copper / Brass / Al</option>
+        </select>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer" id="siteFooter"></footer>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Contact Actions">
+    <a href="tel:+919755999878">Call +91-9755999878</a>
+    <a href="https://wa.me/919755999878?text=Hello%20Rajat%20Group%20Of%20Industries%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" class="wa-bar">WhatsApp Quote</a>
+  </div>
+
+  <div class="modal-backdrop" id="specModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
