@@ -1820,16 +1820,7 @@ a {
     padding: 0 16px;
   }
   .top-bar {
-    font-size: 0.74rem;
-    padding: 6px 0;
-  }
-  .top-bar-left {
     display: none;
-  }
-  .top-bar-links {
-    width: 100%;
-    justify-content: space-between;
-    gap: 8px;
   }
   .nav-inner {
     height: 64px;
@@ -1945,7 +1936,7 @@ a {
     padding: 18px;
   }
   body {
-    padding-bottom: 58px;
+    padding-bottom: 66px;
   }
   .mobile-sticky-bar {
     position: fixed;
@@ -1954,19 +1945,22 @@ a {
     bottom: 0;
     z-index: 150;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: var(--navy);
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 -6px 20px rgba(2, 6, 23, 0.25);
+    grid-template-columns: repeat(5, 1fr);
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.12);
+    padding: 6px 4px;
   }
   .mobile-sticky-bar a {
-    padding: 13px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 4px 2px;
     text-align: center;
-    font-size: 0.84rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    color: var(--white);
-  }
-  .mobile-sticky-bar a.wa-bar {
-    background: var(--gold);
+    color: #0b1f3a;
   }
 }
