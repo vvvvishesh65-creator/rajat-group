@@ -369,7 +369,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <a href="mailto:rajatgroupofind@gmail.com" class="footer-pill">✉ rajatgroupofind@gmail.com</a>
             <a href="tel:+919755999878" class="footer-pill">📞 +91-9755999878 (Head Office)</a>
             <a href="tel:+919755999313" class="footer-pill">📞 +91-9755999313 • 0771-4084318</a>
-            <div class="footer-pill">📍 Shop No 32, Smt. Suraj Devi Shukla Market, Near Hotel Chandra, Station Road, Moudhapara, Raipur, C.G. 492001</div>
+            <div class="footer-pill">📍 Shop No 32, Smt. Suraj Devi Shukla Market, Station Road, Raipur, C.G. 492001</div>
             <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
               <a href="https://wa.me/919755999878" target="_blank" rel="noopener" class="btn btn-gold btn-sm">WhatsApp</a>
               <a href="assets/Rajat_Group_Product_Catalogue_2026.pdf" download class="btn btn-outline-light btn-sm">PDF Catalogue</a>
@@ -404,7 +404,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <div class="footer-bottom-bar">
           <span>© 2026 - 2027 Rajat Group Of Industries. All Rights Reserved.</span>
-          <span>Station Road, Moudhapara, Raipur, Chhattisgarh 492001 • Open 10:00 AM – 10:00 PM</span>
+          <span>Station Road, Raipur, Chhattisgarh 492001 • Open 10:00 AM – 10:00 PM</span>
         </div>
       </div>
     `;

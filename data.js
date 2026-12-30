@@ -439,7 +439,7 @@ window.RAJAT_BLOGS = [
       'Choosing the right piping material is one of the highest-impact decisions in plant design. Selecting an over-engineered alloy inflates capital cost, while under-specifying leads to premature corrosion and unplanned shutdowns.',
       'Carbon Steel (ASTM A106 Gr. B / IS 1239) remains the backbone for steam, compressed air, structural, and non-corrosive utility lines due to its high mechanical strength and cost efficiency.',
       'Stainless Steel 304 / 304L offers dependable corrosion resistance for general food, dairy, and architectural piping, while SS 316 / 316L adds 2–3% Molybdenum for superior resistance against chlorides, acids, and pharmaceutical process fluids.',
-      'At Rajat Group Of Industries (Station Road, Moudhapara, Raipur), our technical consultation team helps contractors and plant engineers match exact IS, ASTM, and ASME schedules to site operating conditions—ensuring both compliance and budget efficiency.'
+      'At Rajat Group Of Industries (Station Road, Raipur), our technical consultation team helps contractors and plant engineers match exact IS, ASTM, and ASME schedules to site operating conditions—ensuring both compliance and budget efficiency.'
     ]
   },
   {
@@ -726,7 +726,7 @@ window.RAJAT_GUIDES = {
     breadcrumb: 'SS Pipe Supplier in Raipur',
     title: 'Leading SS Pipe Supplier in Raipur & Chhattisgarh',
     seoTitle: 'SS Pipe Supplier in Raipur & Chhattisgarh | SS 304 & 316 Pipes | Rajat Group Of Industries',
-    seoDesc: 'Trusted SS pipe supplier in Station Road, Moudhapara, Raipur, C.G. Ready stock of SS 304, 304L, 316, 316L seamless, ERW & Jindal stainless steel pipes.',
+    seoDesc: 'Trusted SS pipe supplier in Station Road, Raipur, C.G. Ready stock of SS 304, 304L, 316, 316L seamless, ERW & Jindal stainless steel pipes.',
     seoKeywords: 'ss pipe in raipur, ss pipe supplier in raipur, stainless steel pipe dealers raipur cg, ss 304 316 pipe raipur',
     subtitle: 'Serving Station Road, Urla, Siltara, Bhanpuri, Bhilai, Durg, Korba, Bilaspur, Raigarh & pan-India since 2013.',
     image: 'assets/prod_pipes.jpg',
@@ -734,13 +734,13 @@ window.RAJAT_GUIDES = {
       'Grades: SS 304, 304L, 316, 316L, 310, 321 & Duplex 2205',
       'Sizes: 1/4" NB to 48" NB across Sch 5S, 10S, 40S, 80S, 160 & XXS',
       'Standards: ASTM A312, A358, A213, A249 & ASME B36.19M',
-      'Ready stock at Station Road, Moudhapara, Raipur, Chhattisgarh 492001',
+      'Ready stock at Station Road, Raipur, Chhattisgarh 492001',
       'Same-day dispatch to Urla, Siltara, Bhilai, Korba & Bilaspur industrial areas',
       'Also stocked: Jindal Pipes, MS/CS Seamless Pipes, GI & HDPE-Lined RCC Pipes'
     ],
     body: [
       'Rajat Group Of Industries is a leading SS pipe supplier in Raipur, Chhattisgarh, maintaining ready stock of Seamless, ERW, and Welded Stainless Steel Pipes in SS 304, 304L, 316, and 316L.',
-      'Whether your project is in Urla, Siltara, Bhilai Steel Plant belt, Korba power plants, or Bilaspur, our Station Road, Moudhapara hub provides fast quotations, custom cut-to-length supply, and reliable doorstep delivery.'
+      'Whether your project is in Urla, Siltara, Bhilai Steel Plant belt, Korba power plants, or Bilaspur, our Station Road hub provides fast quotations, custom cut-to-length supply, and reliable doorstep delivery.'
     ],
     relatedCategory: 'pipes'
   },
@@ -913,7 +913,7 @@ window.RAJAT_GUIDES = {
       'Compression, Tension & Die Springs + SS Spring & Binding Wire (0.1–25 mm)'
     ],
     body: [
-      'Rajat Group Of Industries stocks complete industrial fastening, spring, and stainless wire solutions at Station Road, Moudhapara, Raipur.'
+      'Rajat Group Of Industries stocks complete industrial fastening, spring, and stainless wire solutions at Station Road, Raipur.'
     ],
     relatedCategory: 'fasteners'
   },
