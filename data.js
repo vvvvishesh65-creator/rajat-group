@@ -378,7 +378,7 @@ window.RAJAT_PRODUCTS = [
   },
   {
     id: 'ss-bush-big-pipes',
-    section: 'PRODUCT 26',
+    section: 'PRODUCT 25',
     name: 'S.S. Bush Pipes & Big Diameter Pipes',
     category: 'pipes',
     image: 'assets/prod_pipes.jpg',
@@ -389,22 +389,6 @@ window.RAJAT_PRODUCTS = [
     specs: [
       ['S.S. Bush Pipes (Heavy Wall)', 'SS 304, 316, 310, 410', '25 mm to 300 mm OD', 'Heavy Wall Hollow Bar / Bush Stock', 'ASTM A312 / A511'],
       ['S.S. Big Diameter Pipes', 'SS 304L, 316L, 321, Duplex', '14" to 60" NB', 'Sch 10S to Sch 80S • EFW / LSAW', 'ASTM A358 / A409']
-    ]
-  },
-  {
-    id: 'railing-furniture',
-    section: 'PRODUCT 25',
-    name: 'SS Railing, Gate & S.S. Furniture Items',
-    category: 'furniture',
-    image: 'assets/ss-railing.jpg',
-    grades: ['SS 304 / 304L / 316 / 316L', 'Mild / Carbon Steel'],
-    sizeChip: 'Custom & Site Ready',
-    standardChip: 'Architectural & Pharma Grade',
-    summary: 'SS Railing, Grill, Gate & Toughened Glass Railing, PVD Gold fittings, S.S. Furniture Items (worktables, cleanroom racks) & scaffolding hardware in Raipur.',
-    specs: [
-      ['SS Railing, Grill, Gate & Glass Railing', 'SS 304 / 316 Satin, Mirror & PVD Gold', '38 mm / 50.8 mm Pipe', 'Balcony, Staircase & Custom Fitout', 'Architectural & Commercial'],
-      ['S.S. Furniture & Cleanroom Racks', 'SS 304 / 202 Brushed & Mirror', 'Custom Fabricated', 'Worktables, Racks & Balusters', 'Pharma, Food & Office'],
-      ['Scaffolding & Rigging Hardware', 'MS Forged / Alloy Grade 80', '40 / 48.3 mm • 0.5T–25T', 'Couplers, Props, Jacks & Shackles', 'BS 1139 / IS 2750']
     ]
   }
 ];
@@ -618,15 +602,6 @@ window.RAJAT_CATEGORIES = [
     href: 'product.html?id=gi-pipes',
     filterKey: 'pipes',
     count: 'IS 1239 / IS 458 | Light, Med & Heavy'
-  },
-  {
-    id: 'ss-railing',
-    title: 'SS Railing, Gate & Furniture Items',
-    subtitle: 'Balcony, Staircase, PVD Gold, Glass Railings & SS Furniture',
-    image: 'assets/ss-railing.jpg',
-    href: 'product.html?id=railing-furniture',
-    filterKey: 'furniture',
-    count: 'SS 304 / 316 | Custom Fabrication'
   },
   {
     id: 'weldmesh',
@@ -935,24 +910,6 @@ window.RAJAT_GUIDES = {
       'We supply precision Ferrous and Non-Ferrous metals across Raipur and Central India for electrical switchgear, heavy machinery bushings, and heat exchangers.'
     ],
     relatedCategory: 'gunmetal'
-  },
-  'ss-railing-furniture-raipur': {
-    breadcrumb: 'SS Railing & Furniture',
-    title: 'SS Railing, Glass Railing, Gate & S.S. Furniture Items in Raipur',
-    seoTitle: 'SS Railing, Glass Railing & S.S. Furniture Items in Raipur, C.G. | Rajat Group',
-    seoDesc: 'SS 304/316 Balcony & Glass Railings, PVD Gold fittings, Cleanroom Worktables, S.S. Furniture Items & Scaffolding Hardware in Raipur.',
-    seoKeywords: 'ss railing raipur, glass railing fittings raipur cg, ss furniture items chhattisgarh',
-    subtitle: 'Balcony, Staircase & Toughened Glass Railings, Cleanroom Racks, S.S. Furniture & Scaffolding Couplers.',
-    image: 'assets/ss-railing.jpg',
-    highlights: [
-      'SS 304 / 316 Satin, Mirror & PVD Gold Railing Pipes, Balusters & Brackets',
-      'Cleanroom Worktables, Storage Racks & S.S. Furniture Items for Pharma & Food',
-      'Scaffolding Swivel/Fixed Couplers, Props, Jacks & Grade 80 Rigging Hardware'
-    ],
-    body: [
-      'From modern commercial glass railings and S.S. furniture items to heavy construction scaffolding couplers, Rajat Group Of Industries delivers end-to-end supply and installation in Raipur, C.G.'
-    ],
-    relatedCategory: 'furniture'
   }
 };
 
