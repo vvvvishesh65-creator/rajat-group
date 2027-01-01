@@ -195,6 +195,10 @@
       const params = new URLSearchParams(window.location.search);
       const id = params.get('id');
       const products = window.RAJAT_PRODUCTS || [];
+      if (id && products.some((item) => item.id === id)) {
+        window.location.replace(`${id}.html${window.location.hash || ''}`);
+        return;
+      }
       const p = products.find((item) => item.id === id) || products[0];
       if (!p) return;
 
@@ -242,8 +246,8 @@
             <p class="product-summary">${rel.summary}</p>
             <div class="product-chips"><span class="chip">${rel.sizeChip}</span><span class="chip">${rel.standardChip}</span></div>
             <div class="product-actions">
-              <a href="product.html?id=${rel.id}" class="btn btn-primary btn-sm">View Product Page →</a>
-              <a href="product.html?id=${rel.id}#productRfq" class="btn btn-outline-navy btn-sm">Enquire</a>
+              <a href="${rel.id}.html" class="btn btn-primary btn-sm">View Product Page →</a>
+              <a href="${rel.id}.html#productRfq" class="btn btn-outline-navy btn-sm">Enquire</a>
             </div>
           </div>
         </article>

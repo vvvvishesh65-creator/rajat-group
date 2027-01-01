@@ -464,7 +464,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Stainless Steel Pipes',
     subtitle: 'Seamless, Welded, ERW, Jindal & Hollow Sections in Raipur, C.G.',
     image: 'assets/prod_pipes.jpg',
-    href: 'product.html?id=ss-pipes',
+    href: 'ss-pipes.html',
     filterKey: 'pipes',
     count: 'Sch 5S – XXS | 1/4" to 48" NB'
   },
@@ -473,7 +473,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Jindal Pipes and Tubes',
     subtitle: 'Jindal Stainless (JSL) Seamless & ERW Pipes in Raipur',
     image: 'assets/jindal-pipes-raipur.png',
-    href: 'product.html?id=jindal-pipes',
+    href: 'jindal-pipes.html',
     filterKey: 'pipes',
     count: 'SS 304 / 304L / 316 / 316L | Ready Stock'
   },
@@ -482,7 +482,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Stainless Steel & Structural Plates',
     subtitle: 'Hot Rolled Plates, MS IS 2062 & Custom Cut-to-Size in Raipur',
     image: 'assets/ss-plates.png',
-    href: 'product.html?id=steel-plates',
+    href: 'steel-plates.html',
     filterKey: 'steel',
     count: '5 mm – 100 mm | ASTM A240 / IS 2062'
   },
@@ -491,7 +491,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Stainless Steel & MS Flanges',
     subtitle: 'Weldneck, Slip-On, Blind, Socket Weld & RTJ Flanges',
     image: 'assets/prod_flanges.jpg',
-    href: 'product.html?id=flanges',
+    href: 'flanges.html',
     filterKey: 'flanges',
     count: 'Class 150# – 2500# | 1/2" to 60" NB'
   },
@@ -500,7 +500,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Buttweld Fittings',
     subtitle: 'Elbows, Tees, Reducers, Stub Ends & Caps in Raipur, C.G.',
     image: 'assets/ss-buttweld-fittings.jpg',
-    href: 'product.html?id=buttweld-fittings',
+    href: 'buttweld-fittings.html',
     filterKey: 'fittings',
     count: 'ASME B16.9 | 1/2" to 48" NB'
   },
@@ -509,7 +509,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Industrial Valves & Ball Valves',
     subtitle: 'Ball, Gate, Globe, Check, Butterfly Valves & Strainers',
     image: 'assets/prod_valves.jpg',
-    href: 'product.html?id=valves',
+    href: 'valves.html',
     filterKey: 'valves',
     count: 'API 6D / API 609 | 8 mm – 1200 mm'
   },
@@ -518,7 +518,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Rod & Round Bars (Kamachi TMT)',
     subtitle: 'Bright, Black, Hex, Square Bars & Kamachi TMT in Raipur',
     image: 'assets/prod_round_bars.jpg',
-    href: 'product.html?id=round-bars',
+    href: 'round-bars.html',
     filterKey: 'rounds',
     count: '6 mm – 250 mm Dia | ASTM A276 / IS 1786'
   },
@@ -527,7 +527,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Patti (Flat Bar & Strips)',
     subtitle: 'Slit-Edge & Hot-Rolled SS & MS Flat Bars in Raipur',
     image: 'assets/ss-patti.jpg',
-    href: 'product.html?id=ss-patti-flats',
+    href: 'ss-patti-flats.html',
     filterKey: 'rounds',
     count: '12 mm – 150 mm Width | 3 – 25 mm Thick'
   },
@@ -536,7 +536,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Angle & Channel',
     subtitle: 'Equal/Unequal Angles, U-Channels & Structural Beams',
     image: 'assets/ss-angle-channel.jpg',
-    href: 'product.html?id=ss-angle-channel',
+    href: 'ss-angle-channel.html',
     filterKey: 'rounds',
     count: '20×20 mm – 150×150 mm | SS 304 / 316L'
   },
@@ -545,7 +545,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Perforated Sheet',
     subtitle: 'CNC-Punched Round, Square & Slotted Sheets in Raipur',
     image: 'assets/prod_sheets.jpg',
-    href: 'product.html?id=perforated-sheets',
+    href: 'perforated-sheets.html',
     filterKey: 'perforated',
     count: '0.5 mm – 6 mm | SS 304 / 316 / MS / GI'
   },
@@ -554,7 +554,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Nuts, Bolts, Washers & Anchors',
     subtitle: 'High-Tensile Hex Bolts, Stud Bolts, Washers & Anchors',
     image: 'assets/prod_fasteners.jpg',
-    href: 'product.html?id=fasteners',
+    href: 'fasteners.html',
     filterKey: 'fasteners',
     count: '1/8" to 4" | DIN 931 / ASTM A193'
   },
@@ -563,7 +563,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Wiremesh',
     subtitle: 'Woven SS 304 / 316 Filtration & Screening Mesh in Raipur',
     image: 'assets/prod_wiremesh.jpg',
-    href: 'product.html?id=wire-weld-mesh',
+    href: 'wire-weld-mesh.html',
     filterKey: 'perforated',
     count: '2 to 400 Mesh | Plain, Twill & Dutch'
   },
@@ -572,7 +572,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Electropolished Pipes & Tubes',
     subtitle: 'ASME BPE SF4 Mirror Sanitary & Pharma Tubing',
     image: 'assets/ss-electropolished.jpg',
-    href: 'product.html?id=electropolish-pipes',
+    href: 'electropolish-pipes.html',
     filterKey: 'pipes',
     count: 'Ra < 0.38 µm | ASTM A270 / 3-A Sanitary'
   },
@@ -581,7 +581,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Wire & Industrial Springs',
     subtitle: 'Spring, Binding, Cold Heading Coil Wire & Coil Springs',
     image: 'assets/prod_springs.jpg',
-    href: 'product.html?id=springs-wire',
+    href: 'springs-wire.html',
     filterKey: 'fasteners',
     count: '0.1 mm – 25 mm | ASTM A580 / IS 4454'
   },
@@ -590,7 +590,7 @@ window.RAJAT_CATEGORIES = [
     title: 'MS & CS Pipes (ERW & Seamless)',
     subtitle: 'ASTM A106 Gr. B, API 5L, IS 1239 & Boiler Pipes in Raipur',
     image: 'assets/ms-cs-pipes.jpg',
-    href: 'product.html?id=ms-cs-pipes',
+    href: 'ms-cs-pipes.html',
     filterKey: 'pipes',
     count: '1/2" to 48" NB | Sch 10 – XXS'
   },
@@ -599,7 +599,7 @@ window.RAJAT_CATEGORIES = [
     title: 'GI & HDPE-Lined RCC Pipes',
     subtitle: 'Galvanized Iron Class A, B, C & HDPE-Lined Water Pipes',
     image: 'assets/gi-pipes.jpg',
-    href: 'product.html?id=gi-pipes',
+    href: 'gi-pipes.html',
     filterKey: 'pipes',
     count: 'IS 1239 / IS 458 | Light, Med & Heavy'
   },
@@ -608,7 +608,7 @@ window.RAJAT_CATEGORIES = [
     title: 'SS Weldmesh',
     subtitle: 'Resistance-Welded SS Panels & Structural Rolls in Raipur',
     image: 'assets/ss-weldmesh.jpg',
-    href: 'product.html?id=wire-weld-mesh',
+    href: 'wire-weld-mesh.html',
     filterKey: 'perforated',
     count: '1/4" to 4" Opening | SWG 6 – 20'
   },
@@ -617,7 +617,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Nipples, Sockets & Caps',
     subtitle: 'Barrel, Hex, TOE/TBE Nipples, Couplings & Plugs',
     image: 'assets/ss-nipple-socket.jpg',
-    href: 'product.html?id=nipples-sockets',
+    href: 'nipples-sockets.html',
     filterKey: 'fittings',
     count: 'ASTM A733 | 1/8" to 4" NPT/BSP'
   },
@@ -626,7 +626,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Forged & Screwed Fittings',
     subtitle: 'Socketweld & Threaded Elbows, Tees, Unions & Olets',
     image: 'assets/ss-forged-fittings.jpg',
-    href: 'product.html?id=forged-fittings',
+    href: 'forged-fittings.html',
     filterKey: 'fittings',
     count: 'ASME B16.11 | Class 3000# – 9000#'
   },
@@ -635,7 +635,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Stainless Steel Coils',
     subtitle: 'HR & CR Slit Coils, Foils & Precision Shearing in Raipur',
     image: 'assets/ss-coil.jpg',
-    href: 'product.html?id=ss-coils',
+    href: 'ss-coils.html',
     filterKey: 'steel',
     count: '+/- 0.05 mm Slitting | 0.25–12 mm'
   },
@@ -644,7 +644,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Stainless Steel Sheets',
     subtitle: 'Cold Rolled 2B, BA, No.4 Hairline, 8K Mirror & PVD',
     image: 'assets/prod_steel_sheets.jpg',
-    href: 'product.html?id=ss-sheets',
+    href: 'ss-sheets.html',
     filterKey: 'steel',
     count: '0.3 mm – 6 mm | 1000–2000 mm Width'
   },
@@ -653,7 +653,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Dairy Fittings (Sanitary)',
     subtitle: 'TC Clamps, Ferrules, SMS Unions, Sight Glass & Valves',
     image: 'assets/ss-dairy-fittings.jpg',
-    href: 'product.html?id=dairy-fittings',
+    href: 'dairy-fittings.html',
     filterKey: 'fittings',
     count: 'SS 304 / 316L | 3-A / DIN / SMS / IDF'
   },
@@ -662,7 +662,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Industrial Gaskets',
     subtitle: 'Spiral Wound, PTFE, Graphite, Ring Joint (RTJ) & Rubber',
     image: 'assets/ss-gasket.jpg',
-    href: 'product.html?id=gaskets',
+    href: 'gaskets.html',
     filterKey: 'flanges',
     count: 'ASME B16.20 / B16.21 | 150# – 2500#'
   },
@@ -671,7 +671,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Industrial Clamps & Pipe Supports',
     subtitle: 'Heavy-Duty Split Clamps, Rubber-Lined Clamps & U-Bolts',
     image: 'assets/prod_clamps.jpg',
-    href: 'product.html?id=clamps',
+    href: 'clamps.html',
     filterKey: 'clamps',
     count: '15 mm to 600 mm | DIN 3015 / MSS SP-58'
   },
@@ -680,7 +680,7 @@ window.RAJAT_CATEGORIES = [
     title: 'Gun-Metal, Copper, Brass & Alloys',
     subtitle: 'Gun-Metal, Copper/Brass/Al Rods-Patti-Pipes, Monel, Inconel & Titanium',
     image: 'assets/prod_gunmetal.jpg',
-    href: 'product.html?id=gunmetal-non-ferrous',
+    href: 'gunmetal-non-ferrous.html',
     filterKey: 'gunmetal',
     count: 'BS 1400 / ASTM B152 / B165'
   },
@@ -689,7 +689,7 @@ window.RAJAT_CATEGORIES = [
     title: 'S.S. Bush & Big Diameter Pipes',
     subtitle: 'Heavy-Wall S.S. Bush Pipes & Large-Diameter EFW Pipes (14"–60" NB)',
     image: 'assets/prod_pipes.jpg',
-    href: 'product.html?id=ss-bush-big-pipes',
+    href: 'ss-bush-big-pipes.html',
     filterKey: 'pipes',
     count: '14" to 60" NB • ASTM A358 / A511'
   }

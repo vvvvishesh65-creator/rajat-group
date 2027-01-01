@@ -114,6 +114,10 @@
       const guides = window.RAJAT_GUIDES || {};
       const params = new URLSearchParams(window.location.search);
       const slug = params.get('slug') || 'ss-pipe-supplier-in-raipur';
+      if (guides[slug]) {
+        window.location.replace(`${slug}.html`);
+        return;
+      }
       const cfg = guides[slug] || Object.values(guides)[0];
       if (!cfg) return;
 
@@ -141,7 +145,7 @@
       document.getElementById('gStickyWa').href = `https://wa.me/919755999878?text=${waMsg}`;
 
       document.getElementById('allGuideLinks').innerHTML = Object.entries(guides)
-        .map(([k, g]) => `<a href="guide.html?slug=${k}" class="guide-pill ${k === slug ? 'active' : ''}">${g.breadcrumb} →</a>`)
+        .map(([k, g]) => `<a href="${k}.html" class="guide-pill ${k === slug ? 'active' : ''}">${g.breadcrumb} →</a>`)
         .join('');
     });
   </script>

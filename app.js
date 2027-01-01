@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="chip">${p.standardChip}</span>
           </div>
           <div class="product-actions">
-            <a href="product.html?id=${p.id}" class="btn btn-primary btn-sm">View Product Page →</a>
+            <a href="${p.id}.html" class="btn btn-primary btn-sm">View Product Page →</a>
             <button type="button" class="btn btn-outline-navy btn-sm view-specs-btn" data-id="${p.id}">Quick Specs</button>
           </div>
         </div>
@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </ul>
             <div class="footer-sub-title">Product Guides (Raipur, C.G.)</div>
             <ul class="footer-list two-col">
-              ${Object.entries(guides).map(([slug, g]) => `<li><a href="guide.html?slug=${slug}">${g.breadcrumb}</a></li>`).join('')}
+              ${Object.entries(guides).map(([slug, g]) => `<li><a href="${slug}.html">${g.breadcrumb}</a></li>`).join('')}
             </ul>
           </div>
 
